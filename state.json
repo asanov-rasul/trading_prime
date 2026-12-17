@@ -179,8 +179,8 @@
     "source": "Binance Spot",
     "preset": "swing",
     "late": true,
-    "status": "active",
-    "outcome": null,
+    "status": "closed",
+    "outcome": "tp1sl",
     "tpHit": [
      true,
      false,
@@ -188,23 +188,29 @@
     ],
     "stop": 0.9459447141585882,
     "filledT": 1797516000000,
-    "closedT": null,
+    "closedT": 1797526800000,
     "exits": [
      {
       "kind": "tp1",
       "price": 0.928055285841412,
       "frac": 0.4,
       "t": 1797523200000
+     },
+     {
+      "kind": "stop",
+      "price": 0.9462284975728357,
+      "frac": 0.6,
+      "t": 1797526800000
      }
     ],
-    "resultR": null,
-    "lastT": 1797519600000,
+    "resultR": -0.32389995200959787,
+    "lastT": 1797523200000,
     "note": ""
    },
    "ann": true,
    "want": false,
    "sent": {
-    "status": "active",
+    "status": "closed",
     "tp": [
      true,
      false,
