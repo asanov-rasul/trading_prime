@@ -2,7 +2,217 @@
  "v": 1,
  "startedT": 1795254564842,
  "chatReady": true,
- "signals": [],
+ "signals": [
+  {
+   "sig": {
+    "id": "ATOMUSDT-1797512400000-S-soft",
+    "sym": "ATOMUSDT",
+    "coin": "ATOM",
+    "dir": -1,
+    "side": "SHORT",
+    "tf": {
+     "ltf": "1h",
+     "mtf": "4h",
+     "htf": "1d"
+    },
+    "mode": "soft",
+    "createdT": 1797516000000,
+    "triggerT": 1797512400000,
+    "triggerClose": 0.926,
+    "expiresT": 1797861600000,
+    "expiryBars": 96,
+    "ltfMs": 3600000,
+    "entry": 0.937,
+    "sl": 0.9459447141585882,
+    "tp1": 0.928055285841412,
+    "tp2": 0.9191105716828238,
+    "tp3": 0.8922764292070595,
+    "R": 0.008944714158588107,
+    "riskPct": 0.9546119699667137,
+    "roomR": 5.813489294129447,
+    "tp3R": 5,
+    "zone": {
+     "bot": 0.937,
+     "top": 0.939,
+     "kind": "ob",
+     "t": 1797505200000,
+     "src": {
+      "bot": 0.937,
+      "top": 0.939
+     }
+    },
+    "poi": {
+     "bot": 0.946,
+     "top": 0.967,
+     "quality": 1,
+     "kind": "fvg",
+     "ob": null,
+     "fvg": {
+      "t": 1797278400000,
+      "bot": 0.946,
+      "top": 0.967,
+      "formedT": 1797292800000,
+      "runs": 1,
+      "fill": 0.14285714285714285
+     },
+     "t": 1797278400000
+    },
+    "sweep": {
+     "t": 1797508800000,
+     "ext": 0.944,
+     "level": null,
+     "type": null
+    },
+    "structure": {
+     "type": "CHoCH",
+     "level": 0.93,
+     "t": 1797512400000
+    },
+    "ote": {
+     "bot": 0.9364,
+     "top": 0.9398
+    },
+    "inOte": true,
+    "target": {
+     "p": 0.885,
+     "type": "swing",
+     "tf": "M",
+     "name": "swing"
+    },
+    "bias": {
+     "struct": "LH/LL",
+     "e50": 1.2151503679822224,
+     "e200": 1.5693724593005076,
+     "emaAlign": true,
+     "eq": 0.917,
+     "lo": 0.885,
+     "hi": 0.949,
+     "pdTf": "4h"
+    },
+    "disp": {
+     "mult": 1.5067859176315015,
+     "pair": false,
+     "vr": 3.6518104502599487
+    },
+    "score": 66,
+    "factors": [
+     {
+      "key": "trend",
+      "label": "Тренд 1d по направлению (LH/LL, EMA50)",
+      "pts": 15,
+      "max": 15,
+      "ok": true
+     },
+     {
+      "key": "ema200",
+      "label": "EMA200 1d подтверждает",
+      "pts": 5,
+      "max": 5,
+      "ok": true
+     },
+     {
+      "key": "pd",
+      "label": "Вход в Premium (выше 50% диапазона 4h)",
+      "pts": 10,
+      "max": 10,
+      "ok": true
+     },
+     {
+      "key": "sweep",
+      "label": "Sweep ликвидности",
+      "pts": 0,
+      "max": 15,
+      "ok": false
+     },
+     {
+      "key": "structure",
+      "label": "CHoCH на 1h с displacement ×1.5 ATR",
+      "pts": 15,
+      "max": 15,
+      "ok": true
+     },
+     {
+      "key": "zone",
+      "label": "Зона 4h: только FVG",
+      "pts": 6,
+      "max": 15,
+      "ok": true
+     },
+     {
+      "key": "ote",
+      "label": "Вход в OTE 0.62–0.79",
+      "pts": 5,
+      "max": 5,
+      "ok": true
+     },
+     {
+      "key": "volume",
+      "label": "Объём displacement ×3.65",
+      "pts": 10,
+      "max": 10,
+      "ok": true
+     },
+     {
+      "key": "room",
+      "label": "Место до цели: 5.8R",
+      "pts": 10,
+      "max": 10,
+      "ok": true
+     }
+    ],
+    "penalties": [
+     {
+      "key": "btc",
+      "label": "BTC против сделки (1d и 4h)",
+      "pts": 0,
+      "active": false
+     },
+     {
+      "key": "lowVol",
+      "label": "Низкая волатильность 4h (ранг ATR 4%)",
+      "pts": -10,
+      "active": true
+     }
+    ],
+    "fee": 0.0005,
+    "slip": 0.0003,
+    "source": "Binance Spot",
+    "preset": "swing",
+    "late": true,
+    "status": "active",
+    "outcome": null,
+    "tpHit": [
+     true,
+     false,
+     false
+    ],
+    "stop": 0.9459447141585882,
+    "filledT": 1797516000000,
+    "closedT": null,
+    "exits": [
+     {
+      "kind": "tp1",
+      "price": 0.928055285841412,
+      "frac": 0.4,
+      "t": 1797523200000
+     }
+    ],
+    "resultR": null,
+    "lastT": 1797519600000,
+    "note": ""
+   },
+   "ann": true,
+   "want": false,
+   "sent": {
+    "status": "active",
+    "tp": [
+     true,
+     false,
+     false
+    ]
+   }
+  }
+ ],
  "seen": {},
  "summaryWeek": "2026-12-14",
  "source": "binanceSpot",
