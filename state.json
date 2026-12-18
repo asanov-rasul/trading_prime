@@ -217,6 +217,208 @@
      false
     ]
    }
+  },
+  {
+   "sig": {
+    "id": "ARBUSDT-1797604200000-L-soft",
+    "sym": "ARBUSDT",
+    "coin": "ARB",
+    "dir": 1,
+    "side": "LONG",
+    "tf": {
+     "ltf": "15m",
+     "mtf": "1h",
+     "htf": "4h"
+    },
+    "mode": "soft",
+    "createdT": 1797605100000,
+    "triggerT": 1797604200000,
+    "triggerClose": 0.106,
+    "expiresT": 1797691500000,
+    "expiryBars": 96,
+    "ltfMs": 900000,
+    "entry": 0.104,
+    "sl": 0.10304156199206255,
+    "tp1": 0.10495843800793744,
+    "tp2": 0.10591687601587489,
+    "tp3": 0.107,
+    "R": 0.0009584380079374483,
+    "riskPct": 0.9215750076321619,
+    "roomR": 3.13009289610288,
+    "tp3R": 3.13009289610288,
+    "zone": {
+     "bot": 0.1036,
+     "top": 0.104,
+     "kind": "ob",
+     "t": 1797602400000,
+     "src": {
+      "bot": 0.1036,
+      "top": 0.104
+     }
+    },
+    "poi": {
+     "bot": 0.1026,
+     "top": 0.1029,
+     "quality": 1,
+     "kind": "fvg",
+     "ob": null,
+     "fvg": {
+      "t": 1797505200000,
+      "bot": 0.1026,
+      "top": 0.1029,
+      "formedT": 1797508800000,
+      "runs": 0,
+      "fill": 0
+     },
+     "t": 1797505200000
+    },
+    "sweep": {
+     "t": 1797595200000,
+     "ext": 0.1032,
+     "level": 0.1035,
+     "type": "swing"
+    },
+    "structure": {
+     "type": "CHoCH",
+     "level": 0.1046,
+     "t": 1797604200000
+    },
+    "ote": {
+     "bot": 0.103788,
+     "top": 0.104264
+    },
+    "inOte": true,
+    "target": {
+     "p": 0.107,
+     "type": "swing",
+     "tf": "M",
+     "name": "swing"
+    },
+    "bias": {
+     "struct": "HH/HL",
+     "e50": 0.10160616529822854,
+     "e200": 0.1153221736508581,
+     "emaAlign": false,
+     "eq": 0.10525,
+     "lo": 0.1035,
+     "hi": 0.107,
+     "pdTf": "1h"
+    },
+    "disp": {
+     "mult": 2.8999536440956204,
+     "pair": false,
+     "vr": 1.1892778769021102
+    },
+    "score": 72,
+    "factors": [
+     {
+      "key": "trend",
+      "label": "Тренд 4h по направлению (HH/HL, EMA50)",
+      "pts": 15,
+      "max": 15,
+      "ok": true
+     },
+     {
+      "key": "ema200",
+      "label": "EMA200 4h подтверждает",
+      "pts": 0,
+      "max": 5,
+      "ok": false
+     },
+     {
+      "key": "pd",
+      "label": "Вход в Discount (ниже 50% диапазона 1h)",
+      "pts": 10,
+      "max": 10,
+      "ok": true
+     },
+     {
+      "key": "sweep",
+      "label": "Sweep: swing low 15m",
+      "pts": 15,
+      "max": 15,
+      "ok": true
+     },
+     {
+      "key": "structure",
+      "label": "CHoCH на 15m с displacement ×2.9 ATR",
+      "pts": 15,
+      "max": 15,
+      "ok": true
+     },
+     {
+      "key": "zone",
+      "label": "Зона 1h: только FVG",
+      "pts": 6,
+      "max": 15,
+      "ok": true
+     },
+     {
+      "key": "ote",
+      "label": "Вход в OTE 0.62–0.79",
+      "pts": 5,
+      "max": 5,
+      "ok": true
+     },
+     {
+      "key": "volume",
+      "label": "Объём displacement ×1.19",
+      "pts": 0,
+      "max": 10,
+      "ok": false
+     },
+     {
+      "key": "room",
+      "label": "Место до цели: 3.1R",
+      "pts": 6,
+      "max": 10,
+      "ok": true
+     }
+    ],
+    "penalties": [
+     {
+      "key": "btc",
+      "label": "BTC против сделки (4h и 1h)",
+      "pts": 0,
+      "active": false
+     },
+     {
+      "key": "lowVol",
+      "label": "Низкая волатильность 1h (ранг ATR 44%)",
+      "pts": 0,
+      "active": false
+     }
+    ],
+    "fee": 0.0005,
+    "slip": 0.0003,
+    "source": "Binance Spot",
+    "preset": "main",
+    "late": true,
+    "status": "pending",
+    "outcome": null,
+    "tpHit": [
+     false,
+     false,
+     false
+    ],
+    "stop": 0.10304156199206255,
+    "filledT": null,
+    "closedT": null,
+    "exits": [],
+    "resultR": null,
+    "lastT": 1797611400000,
+    "note": ""
+   },
+   "ann": true,
+   "want": false,
+   "sent": {
+    "status": "pending",
+    "tp": [
+     false,
+     false,
+     false
+    ]
+   }
   }
  ],
  "seen": {},
