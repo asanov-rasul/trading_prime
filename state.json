@@ -394,8 +394,8 @@
     "source": "Binance Spot",
     "preset": "main",
     "late": true,
-    "status": "pending",
-    "outcome": null,
+    "status": "expired",
+    "outcome": "expired",
     "tpHit": [
      false,
      false,
@@ -403,16 +403,16 @@
     ],
     "stop": 0.10304156199206255,
     "filledT": null,
-    "closedT": null,
+    "closedT": 1797691500000,
     "exits": [],
     "resultR": null,
-    "lastT": 1797638400000,
-    "note": ""
+    "lastT": 1797690600000,
+    "note": "вход не случился за 96 свечей"
    },
    "ann": true,
    "want": false,
    "sent": {
-    "status": "pending",
+    "status": "expired",
     "tp": [
      false,
      false,
