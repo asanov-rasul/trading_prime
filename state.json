@@ -73,9 +73,10 @@
      "htf": "4h"
     },
     "mode": "soft",
+    "preset": "main",
+    "score": 72,
     "createdT": 1797605100000,
     "triggerT": 1797604200000,
-    "triggerClose": 0.106,
     "expiresT": 1797691500000,
     "expiryBars": 96,
     "ltfMs": 900000,
@@ -86,72 +87,128 @@
     "tp3": 0.107,
     "R": 0.0009584380079374483,
     "riskPct": 0.9215750076321619,
-    "roomR": 3.13009289610288,
     "tp3R": 3.13009289610288,
+    "fee": 0.0005,
+    "slip": 0.0003,
+    "late": true,
+    "status": "expired",
+    "outcome": "expired",
+    "tpHit": [
+     false,
+     false,
+     false
+    ],
+    "stop": 0.10304156199206255,
+    "filledT": null,
+    "closedT": 1797691500000,
+    "resultR": null,
+    "lastT": 1797690600000,
+    "note": "вход не случился за 96 свечей",
+    "source": "Binance Spot"
+   },
+   "ann": true,
+   "want": false,
+   "sent": {
+    "status": "expired",
+    "tp": [
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "sig": {
+    "id": "WLDUSDT-1798233300000-L-soft",
+    "sym": "WLDUSDT",
+    "coin": "WLD",
+    "dir": 1,
+    "side": "LONG",
+    "tf": {
+     "ltf": "15m",
+     "mtf": "1h",
+     "htf": "4h"
+    },
+    "mode": "soft",
+    "createdT": 1798234200000,
+    "triggerT": 1798233300000,
+    "triggerClose": 0.258,
+    "expiresT": 1798320600000,
+    "expiryBars": 96,
+    "ltfMs": 900000,
+    "entry": 0.2539,
+    "sl": 0.25282217062650164,
+    "tp1": 0.2549778293734984,
+    "tp2": 0.25605565874699676,
+    "tp3": 0.2592891468674919,
+    "R": 0.0010778293734983735,
+    "riskPct": 0.42450940271696475,
+    "roomR": 6.0306391343766945,
+    "tp3R": 5,
     "zone": {
-     "bot": 0.1036,
-     "top": 0.104,
+     "bot": 0.2538,
+     "top": 0.2539,
      "kind": "ob",
-     "t": 1797602400000,
+     "t": 1798229700000,
      "src": {
-      "bot": 0.1036,
-      "top": 0.104
+      "bot": 0.2538,
+      "top": 0.2539
      }
     },
     "poi": {
-     "bot": 0.1026,
-     "top": 0.1029,
+     "bot": 0.2463,
+     "top": 0.2515,
      "quality": 1,
      "kind": "fvg",
      "ob": null,
      "fvg": {
-      "t": 1797505200000,
-      "bot": 0.1026,
-      "top": 0.1029,
-      "formedT": 1797508800000,
+      "t": 1798038000000,
+      "bot": 0.2463,
+      "top": 0.2515,
+      "formedT": 1798041600000,
       "runs": 0,
       "fill": 0
      },
-     "t": 1797505200000
+     "t": 1798038000000
     },
     "sweep": {
-     "t": 1797595200000,
-     "ext": 0.1032,
-     "level": 0.1035,
-     "type": "swing"
+     "t": 1798229700000,
+     "ext": 0.2532,
+     "level": null,
+     "type": null
     },
     "structure": {
      "type": "CHoCH",
-     "level": 0.1046,
-     "t": 1797604200000
+     "level": 0.2568,
+     "t": 1798233300000
     },
     "ote": {
-     "bot": 0.103788,
-     "top": 0.104264
+     "bot": 0.254397,
+     "top": 0.255366
     },
-    "inOte": true,
+    "inOte": false,
     "target": {
-     "p": 0.107,
-     "type": "swing",
+     "p": 0.2604,
+     "type": "fvg",
      "tf": "M",
-     "name": "swing"
+     "name": "FVG"
     },
     "bias": {
      "struct": "HH/HL",
-     "e50": 0.10160616529822854,
-     "e200": 0.1153221736508581,
-     "emaAlign": false,
-     "eq": 0.10525,
-     "lo": 0.1035,
-     "hi": 0.107,
+     "e50": 0.2441416351466241,
+     "e200": 0.24515490077981136,
+     "emaAlign": true,
+     "eq": 0.2602,
+     "lo": 0.254,
+     "hi": 0.2664,
      "pdTf": "1h"
     },
     "disp": {
-     "mult": 2.8999536440956204,
+     "mult": 1.5117580792326681,
      "pair": false,
-     "vr": 1.1892778769021102
+     "vr": 1.0149557781386755
     },
-    "score": 72,
+    "score": 61,
     "factors": [
      {
       "key": "trend",
@@ -163,9 +220,9 @@
      {
       "key": "ema200",
       "label": "EMA200 4h подтверждает",
-      "pts": 0,
+      "pts": 5,
       "max": 5,
-      "ok": false
+      "ok": true
      },
      {
       "key": "pd",
@@ -176,14 +233,14 @@
      },
      {
       "key": "sweep",
-      "label": "Sweep: swing low 15m",
-      "pts": 15,
+      "label": "Sweep ликвидности",
+      "pts": 0,
       "max": 15,
-      "ok": true
+      "ok": false
      },
      {
       "key": "structure",
-      "label": "CHoCH на 15m с displacement ×2.9 ATR",
+      "label": "CHoCH на 15m с displacement ×1.5 ATR",
       "pts": 15,
       "max": 15,
       "ok": true
@@ -198,21 +255,21 @@
      {
       "key": "ote",
       "label": "Вход в OTE 0.62–0.79",
-      "pts": 5,
+      "pts": 0,
       "max": 5,
-      "ok": true
+      "ok": false
      },
      {
       "key": "volume",
-      "label": "Объём displacement ×1.19",
+      "label": "Объём displacement ×1.01",
       "pts": 0,
       "max": 10,
       "ok": false
      },
      {
       "key": "room",
-      "label": "Место до цели: 3.1R",
-      "pts": 6,
+      "label": "Место до цели: 6.0R",
+      "pts": 10,
       "max": 10,
       "ok": true
      }
@@ -226,7 +283,7 @@
      },
      {
       "key": "lowVol",
-      "label": "Низкая волатильность 1h (ранг ATR 44%)",
+      "label": "Низкая волатильность 1h (ранг ATR 43%)",
       "pts": 0,
       "active": false
      }
@@ -235,26 +292,26 @@
     "slip": 0.0003,
     "source": "Binance Spot",
     "preset": "main",
-    "late": true,
-    "status": "expired",
-    "outcome": "expired",
+    "late": false,
+    "status": "pending",
+    "outcome": null,
     "tpHit": [
      false,
      false,
      false
     ],
-    "stop": 0.10304156199206255,
+    "stop": 0.25282217062650164,
     "filledT": null,
-    "closedT": 1797691500000,
+    "closedT": null,
     "exits": [],
     "resultR": null,
-    "lastT": 1797690600000,
-    "note": "вход не случился за 96 свечей"
+    "lastT": 1798233300000,
+    "note": ""
    },
    "ann": true,
    "want": false,
    "sent": {
-    "status": "expired",
+    "status": "pending",
     "tp": [
      false,
      false,
