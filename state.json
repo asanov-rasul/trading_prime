@@ -293,28 +293,41 @@
     "source": "Binance Spot",
     "preset": "main",
     "late": false,
-    "status": "pending",
+    "status": "active",
     "outcome": null,
     "tpHit": [
-     false,
-     false,
+     true,
+     true,
      false
     ],
-    "stop": 0.25282217062650164,
-    "filledT": null,
+    "stop": 0.2541539,
+    "filledT": 1798306200000,
     "closedT": null,
-    "exits": [],
+    "exits": [
+     {
+      "kind": "tp1",
+      "price": 0.2549778293734984,
+      "frac": 0.4,
+      "t": 1798308900000
+     },
+     {
+      "kind": "tp2",
+      "price": 0.25605565874699676,
+      "frac": 0.3,
+      "t": 1798308900000
+     }
+    ],
     "resultR": null,
-    "lastT": 1798248600000,
+    "lastT": 1798311600000,
     "note": ""
    },
    "ann": true,
    "want": false,
    "sent": {
-    "status": "pending",
+    "status": "active",
     "tp": [
-     false,
-     false,
+     true,
+     true,
      false
     ]
    }
