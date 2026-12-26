@@ -293,8 +293,8 @@
     "source": "Binance Spot",
     "preset": "main",
     "late": false,
-    "status": "active",
-    "outcome": null,
+    "status": "closed",
+    "outcome": "tp2be",
     "tpHit": [
      true,
      true,
@@ -302,7 +302,7 @@
     ],
     "stop": 0.2541539,
     "filledT": 1798306200000,
-    "closedT": null,
+    "closedT": 1798320600000,
     "exits": [
      {
       "kind": "tp1",
@@ -315,16 +315,22 @@
       "price": 0.25605565874699676,
       "frac": 0.3,
       "t": 1798308900000
+     },
+     {
+      "kind": "stop",
+      "price": 0.25407765382999997,
+      "frac": 0.30000000000000004,
+      "t": 1798320600000
      }
     ],
-    "resultR": null,
-    "lastT": 1798311600000,
+    "resultR": 0.8133569016510334,
+    "lastT": 1798319700000,
     "note": ""
    },
    "ann": true,
    "want": false,
    "sent": {
-    "status": "active",
+    "status": "closed",
     "tp": [
      true,
      true,
