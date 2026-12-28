@@ -1,6 +1,6 @@
 {
- "ts": 1798405064292,
- "time": "2026-12-27T20:57:44.292Z",
+ "ts": 1798419218373,
+ "time": "2026-12-28T00:53:38.373Z",
  "version": "1.6.1",
  "telegram": "on",
  "profile": "soft",
@@ -28,11 +28,11 @@
   "open": 0,
   "new": 0,
   "events": 0,
-  "messages": 0
+  "messages": 1
  },
  "outageSince": null,
  "guard": false,
  "errors": [],
  "requests": 119,
- "durationMs": 4566
+ "durationMs": 5112
 }
